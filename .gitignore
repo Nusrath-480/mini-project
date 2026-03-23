@@ -1,0 +1,8 @@
+Data/
+models/
+runs/
+uploads/
+*.pt
+*.pb
+*.weights
+*.h5

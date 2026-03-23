@@ -1,5 +1,0 @@
-person
-person handgun
-handgun
-person knife
-knife
