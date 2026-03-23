@@ -1,0 +1,5 @@
+ultralytics==8.3.50
+opencv-python==4.10.0.84
+flask
+sounddevice==0.5.1
+soundfile==0.13.1
